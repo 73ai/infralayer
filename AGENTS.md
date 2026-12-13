@@ -33,4 +33,4 @@ Centralized AI functionality shared across all services including client librari
 
 ## Navigation
 
-Each service maintains its own documentation and development guidelines in service-specific directories. Refer to individual README files and CLAUDE.md files within each service for detailed implementation information and development instructions.
+Each service maintains its own documentation and development guidelines in service-specific directories. Refer to individual README files and AGENTS.md files within each service for detailed implementation information and development instructions.
